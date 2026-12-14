@@ -1,5 +1,11 @@
 # SpaceX Launch Analysis with SQL
 
+> **This repository has moved.** It is now stage `04-sql-analysis` of the combined project, with its full commit history:
+> **[spacex-falcon9-landing-prediction/04-sql-analysis](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/04-sql-analysis)**
+>
+> This copy is archived and will not be updated.
+
+
 **Answering ten business questions about SpaceX launches with SQL queries on a SQLite database, run from Jupyter.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
